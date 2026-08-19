@@ -1,0 +1,11 @@
+body{
+    background-color: #000000;
+    color: #ffffff;
+    /* background-image: url(https://www.geeska.com/sites/default/files/styles/main_664x374/public/2025-02/GettyImages-2183662735.jpg.webp?itok=5x3mFypp);
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: cover;
+     */
+     background: plum url(https://www.geeska.com/sites/default/files/styles/main_664x374/public/2025-02/GettyImages-2183662735.jpg.webp?itok=5x3mFypp) no-repeat center top fixed;
+
+} 
