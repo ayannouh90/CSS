@@ -1,0 +1,29 @@
+span{
+    background-color: lightblue;
+    margin-top: 2px;
+    display:block;
+}
+div{
+       background-color: lightblue;
+    margin-top: 2px; 
+    display:inline;
+}
+img{
+    width: 200px;
+    height: 200px;
+}
+img{
+    height:200px;
+    float:right;
+    margin-right: 20px;
+}
+
+div{
+    position: static;
+    height: 200px;
+    width: 200px;
+    border-style: solid;
+    border-width: 10px;
+    border-color: aqua;
+
+}
